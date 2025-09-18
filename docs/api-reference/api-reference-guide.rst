@@ -38,11 +38,12 @@ Supported RDNA architectures (wave32):
 * gfx1100
 * gfx1101
 * gfx1102
+* gfx1103
 * gfx1200
 * gfx1201
 
 .. note::
-    gfx11 refers to gfx1100, gfx1101, and gfx1102.
+    gfx11 refers to gfx1100, gfx1101, gfx1102 and gfx1103.
     gfx12 refers to gfx1200 and gfx1201.
 
 

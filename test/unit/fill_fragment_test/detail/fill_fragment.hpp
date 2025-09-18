@@ -113,6 +113,7 @@ namespace rocwmma
                                HipDevice::GFX1100,    \
                                HipDevice::GFX1101,    \
                                HipDevice::GFX1102,    \
+                               HipDevice::GFX1103,    \
                                HipDevice::GFX1151,    \
                                HipDevice::GFX1200,    \
                                HipDevice::GFX1201)

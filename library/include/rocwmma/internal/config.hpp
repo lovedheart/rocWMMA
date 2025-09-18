@@ -64,6 +64,8 @@
 #define ROCWMMA_ARCH_GFX1101 __gfx1101__
 #elif defined(__gfx1102__) && ROCWMMA_DEVICE_COMPILE
 #define ROCWMMA_ARCH_GFX1102 __gfx1102__
+#elif defined(__gfx1103__) && ROCWMMA_DEVICE_COMPILE
+#define ROCWMMA_ARCH_GFX1103 __gfx1103__
 #elif defined(__gfx1151__) && ROCWMMA_DEVICE_COMPILE
 #define ROCWMMA_ARCH_GFX1151 __gfx1151__
 #elif defined(__gfx1200__) && ROCWMMA_DEVICE_COMPILE
